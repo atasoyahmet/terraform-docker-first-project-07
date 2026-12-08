@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "docker" {
-  host = "unix:///Users/ahmetatasoy/.colima/default/docker.sock"
+  host = "unix://${pathexpand("~")}/.colima/default/docker.sock"
 }
 
 resource "docker_image" "hello_world" {
